@@ -12,6 +12,7 @@ const GUIDES: readonly Guide[] = [
   { slug: "shorts-avec-claude", titre: "Transformer une vidéo en shorts avec Claude : les outils et la méthode", fichier: "11-delphine-shorts-avec-claude-guide.pdf" },
   { slug: "tunnel-avec-ia", titre: "Construire son tunnel de vente avec l'IA : la méthode et les vrais bugs", fichier: "12-delphine-tunnel-avec-ia-guide.pdf" },
   { slug: "lexique-ia", titre: "Le lexique de l'IA : 10 mots expliqués avec une cuisine", fichier: "13-delphine-lexique-ia.pdf" },
+  { slug: "machine-a-rendez-vous", titre: "La machine à rendez-vous : le calendrier de l'Avent décortiqué", fichier: "14-delphine-machine-a-rendez-vous-guide.pdf" },
 ];
 
 const guides = {
