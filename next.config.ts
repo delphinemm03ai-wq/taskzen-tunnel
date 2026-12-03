@@ -17,6 +17,7 @@ const nextConfig: NextConfig = {
       { source: "/g/shorts-avec-claude", destination: "/t/guides/inscription-shorts-avec-claude", permanent: false },
       { source: "/g/tunnel-avec-ia", destination: "/t/guides/inscription-tunnel-avec-ia", permanent: false },
       { source: "/g/machine-a-rendez-vous", destination: "/t/guides/inscription-machine-a-rendez-vous", permanent: false },
+      { source: "/g/clone-ia", destination: "/t/guides/inscription-clone-ia", permanent: false },
       { source: "/g/:slug", destination: "/t/guides-sommet/inscription-:slug", permanent: false },
       // Anciennes adresses déjà partagées : elles continuent de marcher.
       { source: "/t/guides-sommet/inscription-quick-capture-obsidian", destination: "/t/guides/inscription-quick-capture-obsidian", permanent: false },
